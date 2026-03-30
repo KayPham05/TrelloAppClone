@@ -1,0 +1,1435 @@
+[
+  {
+    "ContainingType": "TodoAppAPI.Controllers.ActivityController",
+    "Method": "GetActivities",
+    "RelativePath": "v1/api/Activity",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "limit",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "offset",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.ActivityController",
+    "Method": "GetActivitiesByUser",
+    "RelativePath": "v1/api/Activity/user/{userUId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userUId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "limit",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.AddInboxCardController",
+    "Method": "AddInboxCardUser",
+    "RelativePath": "v1/api/add-inbox-card",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "addInboxCard",
+        "Type": "TodoAppAPI.DTOs.AddInboxCard",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.AuthController",
+    "Method": "GoogleLogin",
+    "RelativePath": "v1/api/auth/Google-login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "TodoAppAPI.DTOs.GoogleLoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.AuthController",
+    "Method": "Login",
+    "RelativePath": "v1/api/auth/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "TodoAppAPI.DTOs.LoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.AuthController",
+    "Method": "Logout",
+    "RelativePath": "v1/api/auth/logout",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userUId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.AuthController",
+    "Method": "RefreshToken",
+    "RelativePath": "v1/api/auth/refresh-token",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.AuthController",
+    "Method": "Register",
+    "RelativePath": "v1/api/auth/register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "TodoAppAPI.DTOs.RegisterRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.AuthController",
+    "Method": "Send2FAOtp",
+    "RelativePath": "v1/api/auth/send-2fa-otp",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "email",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.AuthController",
+    "Method": "Verify2FASetup",
+    "RelativePath": "v1/api/auth/verify-2fa-setup",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "email",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "otp",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.AuthController",
+    "Method": "VerifyOtp",
+    "RelativePath": "v1/api/auth/verify-otp",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "TodoAppAPI.DTOs.VerifyOtpRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.BoardMemberController",
+    "Method": "AddBoardMember",
+    "RelativePath": "v1/api/boardMember/{boardUId}/add",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "boardUId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "userUId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "requesterUId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "role",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.BoardMemberController",
+    "Method": "HasPermission",
+    "RelativePath": "v1/api/boardMember/{boardUId}/has-permission",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "boardUId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "userUId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "requiredRole",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.BoardMemberController",
+    "Method": "GetBoardMembers",
+    "RelativePath": "v1/api/boardMember/{boardUId}/members",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "boardUId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.BoardMemberController",
+    "Method": "RemoveBoardMember",
+    "RelativePath": "v1/api/boardMember/{boardUId}/remove/{userUId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "boardUId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "userUId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "requesterUId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.BoardMemberController",
+    "Method": "GetUserRoleInBoard",
+    "RelativePath": "v1/api/boardMember/{boardUId}/role",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "boardUId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "userUId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.BoardMemberController",
+    "Method": "UpdateBoardMemberRole",
+    "RelativePath": "v1/api/boardMember/{boardUId}/update-role",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "boardUId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "userUId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "newRole",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "requesterUId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.BoardController",
+    "Method": "GetAllBoards",
+    "RelativePath": "v1/api/boards",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userUId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.BoardController",
+    "Method": "CreateBoard",
+    "RelativePath": "v1/api/boards",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "board",
+        "Type": "TodoAppAPI.Models.Board",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.BoardController",
+    "Method": "GetBoardById",
+    "RelativePath": "v1/api/boards/{uid}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "uid",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.BoardController",
+    "Method": "UpdateBoard",
+    "RelativePath": "v1/api/boards/{uid}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "uid",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "board",
+        "Type": "TodoAppAPI.Models.Board",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.BoardController",
+    "Method": "DeleteBoard",
+    "RelativePath": "v1/api/boards/{uid}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "uid",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.CardMemberController",
+    "Method": "GetAllMembersByCardUId",
+    "RelativePath": "v1/api/CardMember/{cardUId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cardUId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.CardMemberController",
+    "Method": "AddCardMember",
+    "RelativePath": "v1/api/CardMember/add",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userUId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "requesterUId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "boardUId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "cardUId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.CardMemberController",
+    "Method": "RemoveCardMember",
+    "RelativePath": "v1/api/CardMember/remove",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userUId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "requesterUId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "boardUId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "cardUId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.TodosController",
+    "Method": "Add",
+    "RelativePath": "v1/api/cards",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "card",
+        "Type": "TodoAppAPI.Models.Card",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.TodosController",
+    "Method": "UpdateListUId",
+    "RelativePath": "v1/api/cards/{CardUId}/update-list",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "CardUId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "body",
+        "Type": "TodoAppAPI.DTOs.UpdateListRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.TodosController",
+    "Method": "UpdateSatus",
+    "RelativePath": "v1/api/cards/{CardUId}/update-status",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "CardUId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "newStatus",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.TodosController",
+    "Method": "Get",
+    "RelativePath": "v1/api/cards/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.TodosController",
+    "Method": "Update",
+    "RelativePath": "v1/api/cards/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "card",
+        "Type": "TodoAppAPI.Models.Card",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.TodosController",
+    "Method": "Delete",
+    "RelativePath": "v1/api/cards/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.TodosController",
+    "Method": "GetDescription",
+    "RelativePath": "v1/api/cards/{id}/description",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.TodosController",
+    "Method": "AddCardToInbox",
+    "RelativePath": "v1/api/cards/{userUId}/inbox",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userUId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "card",
+        "Type": "TodoAppAPI.Models.Card",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.TodosController",
+    "Method": "GetByBoard",
+    "RelativePath": "v1/api/cards/by-board/{boardUId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "boardUId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.CommentsController",
+    "Method": "Add",
+    "RelativePath": "v1/api/comments",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "comment",
+        "Type": "TodoAppAPI.Models.Comment",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.CommentsController",
+    "Method": "GetById",
+    "RelativePath": "v1/api/comments/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.CommentsController",
+    "Method": "Update",
+    "RelativePath": "v1/api/comments/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "comment",
+        "Type": "TodoAppAPI.Models.Comment",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.CommentsController",
+    "Method": "Delete",
+    "RelativePath": "v1/api/comments/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.CommentsController",
+    "Method": "GetCommentsByCard",
+    "RelativePath": "v1/api/comments/card/{cardUId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cardUId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.ListController",
+    "Method": "GetAllList",
+    "RelativePath": "v1/api/lists",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "boardUId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.ListController",
+    "Method": "CreateList",
+    "RelativePath": "v1/api/lists",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "list",
+        "Type": "TodoAppAPI.Models.List",
+        "IsRequired": true
+      },
+      {
+        "Name": "userUId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.ListController",
+    "Method": "UpdateStatus",
+    "RelativePath": "v1/api/lists/{listUId}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "listUId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "newStatus",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "userUId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.ListController",
+    "Method": "Reorder",
+    "RelativePath": "v1/api/lists/reorder",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "TodoAppAPI.DTOs.ReorderRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.NotificationController",
+    "Method": "GetNotifications",
+    "RelativePath": "v1/api/notifications",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.NotificationController",
+    "Method": "CreateNotification",
+    "RelativePath": "v1/api/notifications",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "TodoAppAPI.DTOs.NotificationDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.NotificationController",
+    "Method": "DeleteNotification",
+    "RelativePath": "v1/api/notifications/{notiId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "notiId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.NotificationController",
+    "Method": "MarkAsRead",
+    "RelativePath": "v1/api/notifications/{notiId}/read",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "notiId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.NotificationController",
+    "Method": "MarkAllAsRead",
+    "RelativePath": "v1/api/notifications/read-all",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.Ping",
+    "Method": "PingAlive",
+    "RelativePath": "v1/api/ping",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.UserRecentCotroller",
+    "Method": "GetUserRecentBoard",
+    "RelativePath": "v1/api/RecentBoard",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userUId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.UserRecentCotroller",
+    "Method": "SaveRecent",
+    "RelativePath": "v1/api/RecentBoard/{userUId}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userUId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "boardUId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.TodoItemController",
+    "Method": "GetTodoItemsByCardUId",
+    "RelativePath": "v1/api/todoItem/{cardUId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cardUId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.TodoItemController",
+    "Method": "DeleteTodoItem",
+    "RelativePath": "v1/api/todoItem/{todoItemUId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "todoItemUId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.TodoItemController",
+    "Method": "UpdateStatus",
+    "RelativePath": "v1/api/todoItem/{todoItemUId}/update-status",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "todoItemUId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "status",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.TodoItemController",
+    "Method": "AddTodoItem",
+    "RelativePath": "v1/api/todoItem/add",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "TodoAppAPI.DTOs.AddTodoItemRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.UserInboxCardController",
+    "Method": "GetUserInboxCards",
+    "RelativePath": "v1/api/user-inbox/{userUId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userUId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.UserInboxCardController",
+    "Method": "AddUserInboxCard",
+    "RelativePath": "v1/api/user-inbox/{userUId}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userUId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "cardUId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.UserController",
+    "Method": "AddBio",
+    "RelativePath": "v1/api/users/AddBio",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userUId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Bio",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.UserController",
+    "Method": "AddUsername",
+    "RelativePath": "v1/api/users/AddUsername",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userUId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "username",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.UserController",
+    "Method": "GetUserByEmail",
+    "RelativePath": "v1/api/users/get-by-email",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "email",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.UserController",
+    "Method": "GetVerificationStatus",
+    "RelativePath": "v1/api/users/get-verification-status",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "email",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.UserController",
+    "Method": "GetBio",
+    "RelativePath": "v1/api/users/GetBio",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userUId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.UserController",
+    "Method": "GetUsername",
+    "RelativePath": "v1/api/users/GetUsername",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userUId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.UserController",
+    "Method": "ResendVerificationCode",
+    "RelativePath": "v1/api/users/resend-code",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "email",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.UserController",
+    "Method": "ToggleTwoFactor",
+    "RelativePath": "v1/api/users/toggle-2fa",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userUId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "enabled",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.UserController",
+    "Method": "VerifyCode",
+    "RelativePath": "v1/api/users/verify-code",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "TodoAppAPI.DTOs.VerifyCodeRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.WorkspaceController",
+    "Method": "GetAllWorkspaces",
+    "RelativePath": "v1/api/workspace",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userUid",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.WorkspaceController",
+    "Method": "GetBoards",
+    "RelativePath": "v1/api/workspace/{id}/boards",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "userUId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.WorkspaceController",
+    "Method": "GetMembers",
+    "RelativePath": "v1/api/workspace/{id}/members",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.WorkspaceController",
+    "Method": "InviteUserToWorkspace",
+    "RelativePath": "v1/api/workspace/{workspaceId}/invite",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "workspaceId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "TodoAppAPI.DTOs.InviteUser",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.WorkspaceController",
+    "Method": "RemoveMember",
+    "RelativePath": "v1/api/workspace/{workspaceId}/members/{userId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "workspaceId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "userId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "requesterUId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.WorkspaceController",
+    "Method": "UpdateMemberRole",
+    "RelativePath": "v1/api/workspace/{workspaceUId}/update-role",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "workspaceUId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "targetUserUId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "newRole",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "requesterUId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.WorkspaceController",
+    "Method": "CreateWorkspace",
+    "RelativePath": "v1/api/workspace/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "creatorUserId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "name",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "description",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.WorkspaceController",
+    "Method": "DeleteWorkspace",
+    "RelativePath": "v1/api/workspace/delete",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "workspaceId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "requestUserId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TodoAppAPI.Controllers.WorkspaceController",
+    "Method": "UpdateWorkspace",
+    "RelativePath": "v1/api/workspace/update",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "TodoAppAPI.DTOs.UpdateWorkspaceDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

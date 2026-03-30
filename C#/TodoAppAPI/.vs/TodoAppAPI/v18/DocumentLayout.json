@@ -1,0 +1,682 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\controllers\\todoitemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:controllers\\todoitemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\controllers\\cardmembercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:controllers\\cardmembercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\controllers\\commentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:controllers\\commentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\controllers\\listcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:controllers\\listcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\controllers\\notificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:controllers\\notificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\controllers\\todoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:controllers\\todoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\controllers\\userrecentcotroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:controllers\\userrecentcotroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\controllers\\workspacecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:controllers\\workspacecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\controllers\\ping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:controllers\\ping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\controllers\\userinboxcardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:controllers\\userinboxcardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\service\\userinboxcardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:service\\userinboxcardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\dtos\\carddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:dtos\\carddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\controllers\\activitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:controllers\\activitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\models\\activity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:models\\activity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\service\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:service\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\dtos\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:dtos\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\service\\email\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:service\\email\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\todoappapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:todoappapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\controllers\\boardmembercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:controllers\\boardmembercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\controllers\\addinboxcardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:controllers\\addinboxcardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\service\\userboardrecentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:service\\userboardrecentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\service\\todoitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:service\\todoitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\service\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:service\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\dtos\\verifytwofactorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:dtos\\verifytwofactorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\dtos\\verifyotprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:dtos\\verifyotprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\configurations\\boardconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:configurations\\boardconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\configurations\\activityconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:configurations\\activityconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\dtos\\updatelistrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:dtos\\updatelistrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\dtos\\workspacedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:dtos\\workspacedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\dtos\\workspacemembersdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:dtos\\workspacemembersdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\service\\workspaceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:service\\workspaceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\hk2n3\\btlapp\\todoappapi\\migrations\\20260323070731_initdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:migrations\\20260323070731_initdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 697,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CommentsController.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Controllers\\CommentsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CommentsController.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Controllers\\CommentsController.cs",
+              "RelativeToolTip": "Controllers\\CommentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T14:17:28.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ListController.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Controllers\\ListController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ListController.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Controllers\\ListController.cs",
+              "RelativeToolTip": "Controllers\\ListController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T14:17:26.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NotificationController.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Controllers\\NotificationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\NotificationController.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Controllers\\NotificationController.cs",
+              "RelativeToolTip": "Controllers\\NotificationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T14:17:24.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TodoItemController.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Controllers\\TodoItemController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TodoItemController.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Controllers\\TodoItemController.cs",
+              "RelativeToolTip": "Controllers\\TodoItemController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T14:16:41.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TodosController.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Controllers\\TodosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TodosController.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Controllers\\TodosController.cs",
+              "RelativeToolTip": "Controllers\\TodosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T06:13:14.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CardMemberController.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Controllers\\CardMemberController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CardMemberController.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Controllers\\CardMemberController.cs",
+              "RelativeToolTip": "Controllers\\CardMemberController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T06:12:35.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Ping.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Controllers\\Ping.cs",
+              "RelativeDocumentMoniker": "Controllers\\Ping.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Controllers\\Ping.cs",
+              "RelativeToolTip": "Controllers\\Ping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T06:12:23.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserInboxCardController.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Controllers\\UserInboxCardController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserInboxCardController.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Controllers\\UserInboxCardController.cs",
+              "RelativeToolTip": "Controllers\\UserInboxCardController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwB4AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T16:35:31.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WorkspaceController.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Controllers\\WorkspaceController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WorkspaceController.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Controllers\\WorkspaceController.cs",
+              "RelativeToolTip": "Controllers\\WorkspaceController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:01:09.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserRecentCotroller.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Controllers\\UserRecentCotroller.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserRecentCotroller.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Controllers\\UserRecentCotroller.cs",
+              "RelativeToolTip": "Controllers\\UserRecentCotroller.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:01:09.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AuthResponse.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\DTOs\\AuthResponse.cs",
+              "RelativeDocumentMoniker": "DTOs\\AuthResponse.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\DTOs\\AuthResponse.cs",
+              "RelativeToolTip": "DTOs\\AuthResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:01:09.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Dockerfile",
+              "RelativeDocumentMoniker": "Dockerfile",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Dockerfile",
+              "RelativeToolTip": "Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-23T07:01:09.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAowF8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:01:09.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwHYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:01:09.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:01:09.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserInboxCardService.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Service\\UserInboxCardService.cs",
+              "RelativeDocumentMoniker": "Service\\UserInboxCardService.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Service\\UserInboxCardService.cs",
+              "RelativeToolTip": "Service\\UserInboxCardService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T16:37:49.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CardDTO.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\DTOs\\CardDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\CardDTO.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\DTOs\\CardDTO.cs",
+              "RelativeToolTip": "DTOs\\CardDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T03:44:05.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Activity.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Models\\Activity.cs",
+              "RelativeDocumentMoniker": "Models\\Activity.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Models\\Activity.cs",
+              "RelativeToolTip": "Models\\Activity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T03:13:27.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ActivityController.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Controllers\\ActivityController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ActivityController.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Controllers\\ActivityController.cs",
+              "RelativeToolTip": "Controllers\\ActivityController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:01:09.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Service\\AuthService.cs",
+              "RelativeDocumentMoniker": "Service\\AuthService.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Service\\AuthService.cs",
+              "RelativeToolTip": "Service\\AuthService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAqwCAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:01:09.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Service\\UserService.cs",
+              "RelativeDocumentMoniker": "Service\\UserService.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Service\\UserService.cs",
+              "RelativeToolTip": "Service\\UserService.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAlwFQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:01:09.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Service\\Email\\EmailService.cs",
+              "RelativeDocumentMoniker": "Service\\Email\\EmailService.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Service\\Email\\EmailService.cs",
+              "RelativeToolTip": "Service\\Email\\EmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:01:09.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IAuthService.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:01:09.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-23T09:00:16.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-23T07:01:09.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-23T09:01:22.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "TodoAppAPI.http",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\TodoAppAPI.http",
+              "RelativeDocumentMoniker": "TodoAppAPI.http",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\TodoAppAPI.http",
+              "RelativeToolTip": "TodoAppAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-03-23T07:01:09.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "20260323070731_InitDb.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Migrations\\20260323070731_InitDb.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260323070731_InitDb.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Migrations\\20260323070731_InitDb.cs",
+              "RelativeToolTip": "Migrations\\20260323070731_InitDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:07:31.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "NotificationService.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Service\\NotificationService.cs",
+              "RelativeDocumentMoniker": "Service\\NotificationService.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Service\\NotificationService.cs",
+              "RelativeToolTip": "Service\\NotificationService.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:01:09.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "TodoItemService.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Service\\TodoItemService.cs",
+              "RelativeDocumentMoniker": "Service\\TodoItemService.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Service\\TodoItemService.cs",
+              "RelativeToolTip": "Service\\TodoItemService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:01:09.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "BoardMemberController.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Controllers\\BoardMemberController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BoardMemberController.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Controllers\\BoardMemberController.cs",
+              "RelativeToolTip": "Controllers\\BoardMemberController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:01:09.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AddInboxCardController.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Controllers\\AddInboxCardController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AddInboxCardController.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Controllers\\AddInboxCardController.cs",
+              "RelativeToolTip": "Controllers\\AddInboxCardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:01:09.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UserBoardRecentService.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Service\\UserBoardRecentService.cs",
+              "RelativeDocumentMoniker": "Service\\UserBoardRecentService.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Service\\UserBoardRecentService.cs",
+              "RelativeToolTip": "Service\\UserBoardRecentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:01:09.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "VerifyTwoFactorResponse.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\DTOs\\VerifyTwoFactorResponse.cs",
+              "RelativeDocumentMoniker": "DTOs\\VerifyTwoFactorResponse.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\DTOs\\VerifyTwoFactorResponse.cs",
+              "RelativeToolTip": "DTOs\\VerifyTwoFactorResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:01:09.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "BoardConfiguration.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Configurations\\BoardConfiguration.cs",
+              "RelativeDocumentMoniker": "Configurations\\BoardConfiguration.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Configurations\\BoardConfiguration.cs",
+              "RelativeToolTip": "Configurations\\BoardConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:01:09.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "VerifyOtpRequest.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\DTOs\\VerifyOtpRequest.cs",
+              "RelativeDocumentMoniker": "DTOs\\VerifyOtpRequest.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\DTOs\\VerifyOtpRequest.cs",
+              "RelativeToolTip": "DTOs\\VerifyOtpRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:01:09.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ActivityConfiguration.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Configurations\\ActivityConfiguration.cs",
+              "RelativeDocumentMoniker": "Configurations\\ActivityConfiguration.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Configurations\\ActivityConfiguration.cs",
+              "RelativeToolTip": "Configurations\\ActivityConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:01:09.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "UpdateListRequest.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\DTOs\\UpdateListRequest.cs",
+              "RelativeDocumentMoniker": "DTOs\\UpdateListRequest.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\DTOs\\UpdateListRequest.cs",
+              "RelativeToolTip": "DTOs\\UpdateListRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:01:09.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "WorkspaceDTO.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\DTOs\\WorkspaceDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\WorkspaceDTO.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\DTOs\\WorkspaceDTO.cs",
+              "RelativeToolTip": "DTOs\\WorkspaceDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:01:09.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "WorkspaceMembersDto.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\DTOs\\WorkspaceMembersDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\WorkspaceMembersDto.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\DTOs\\WorkspaceMembersDto.cs",
+              "RelativeToolTip": "DTOs\\WorkspaceMembersDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:01:09.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "WorkspaceService.cs",
+              "DocumentMoniker": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Service\\WorkspaceService.cs",
+              "RelativeDocumentMoniker": "Service\\WorkspaceService.cs",
+              "ToolTip": "D:\\Git\\HK2N3\\BTLAPP\\TodoAppAPI\\Service\\WorkspaceService.cs",
+              "RelativeToolTip": "Service\\WorkspaceService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:01:09.747Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

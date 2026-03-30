@@ -1,0 +1,489 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\web\\trelloclone_v2\\backend\\todoappapi\\service\\email\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:service\\email\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\web\\trelloclone_v2\\backend\\todoappapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\web\\trelloclone_v2\\backend\\todoappapi\\todoappapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:todoappapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\web\\trelloclone_v2\\backend\\todoappapi\\controllers\\boardmembercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:controllers\\boardmembercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\web\\trelloclone_v2\\backend\\todoappapi\\controllers\\addinboxcardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:controllers\\addinboxcardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\web\\trelloclone_v2\\backend\\todoappapi\\service\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:service\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\web\\trelloclone_v2\\backend\\todoappapi\\service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\web\\trelloclone_v2\\backend\\todoappapi\\dtos\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:dtos\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\web\\trelloclone_v2\\backend\\todoappapi\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\web\\trelloclone_v2\\backend\\todoappapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\web\\trelloclone_v2\\backend\\todoappapi\\service\\userboardrecentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:service\\userboardrecentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\web\\trelloclone_v2\\backend\\todoappapi\\service\\todoitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:service\\todoitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\web\\trelloclone_v2\\backend\\todoappapi\\service\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:service\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\web\\trelloclone_v2\\backend\\todoappapi\\dtos\\verifytwofactorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:dtos\\verifytwofactorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\web\\trelloclone_v2\\backend\\todoappapi\\dtos\\verifyotprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:dtos\\verifyotprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\web\\trelloclone_v2\\backend\\todoappapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\web\\trelloclone_v2\\backend\\todoappapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\web\\trelloclone_v2\\backend\\todoappapi\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\web\\trelloclone_v2\\backend\\todoappapi\\configurations\\boardconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:configurations\\boardconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\web\\trelloclone_v2\\backend\\todoappapi\\configurations\\activityconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:configurations\\activityconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\web\\trelloclone_v2\\backend\\todoappapi\\controllers\\userrecentcotroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:controllers\\userrecentcotroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\web\\trelloclone_v2\\backend\\todoappapi\\controllers\\workspacecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:controllers\\workspacecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\web\\trelloclone_v2\\backend\\todoappapi\\dtos\\updatelistrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:dtos\\updatelistrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\web\\trelloclone_v2\\backend\\todoappapi\\dtos\\workspacedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:dtos\\workspacedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\web\\trelloclone_v2\\backend\\todoappapi\\dtos\\workspacemembersdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:dtos\\workspacemembersdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\web\\trelloclone_v2\\backend\\todoappapi\\controllers\\activitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:controllers\\activitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\web\\trelloclone_v2\\backend\\todoappapi\\service\\workspaceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:service\\workspaceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|d:\\git\\web\\trelloclone_v2\\backend\\todoappapi\\migrations\\20251115050206_initdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17C6AAAF-401C-4ED1-8B09-5430D1A0B4B8}|TodoAppAPI.csproj|solutionrelative:migrations\\20251115050206_initdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 697,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BoardMemberController.cs",
+              "DocumentMoniker": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Controllers\\BoardMemberController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BoardMemberController.cs",
+              "ToolTip": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Controllers\\BoardMemberController.cs",
+              "RelativeToolTip": "Controllers\\BoardMemberController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T15:10:14.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TodoItemService.cs",
+              "DocumentMoniker": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Service\\TodoItemService.cs",
+              "RelativeDocumentMoniker": "Service\\TodoItemService.cs",
+              "ToolTip": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Service\\TodoItemService.cs",
+              "RelativeToolTip": "Service\\TodoItemService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T07:01:59.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "NotificationService.cs",
+              "DocumentMoniker": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Service\\NotificationService.cs",
+              "RelativeDocumentMoniker": "Service\\NotificationService.cs",
+              "ToolTip": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Service\\NotificationService.cs",
+              "RelativeToolTip": "Service\\NotificationService.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T07:01:53.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IAuthService.cs",
+              "ToolTip": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T05:40:34.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAAAJkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T05:37:24.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Service\\Email\\EmailService.cs",
+              "RelativeDocumentMoniker": "Service\\Email\\EmailService.cs",
+              "ToolTip": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Service\\Email\\EmailService.cs",
+              "RelativeToolTip": "Service\\Email\\EmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T05:36:48.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Service\\AuthService.cs",
+              "RelativeDocumentMoniker": "Service\\AuthService.cs",
+              "ToolTip": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Service\\AuthService.cs",
+              "RelativeToolTip": "Service\\AuthService.cs",
+              "ViewState": "AgIAABwBAAAAAAAAAAAAADIBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T05:29:35.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TodoAppAPI.http",
+              "DocumentMoniker": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\TodoAppAPI.http",
+              "RelativeDocumentMoniker": "TodoAppAPI.http",
+              "ToolTip": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\TodoAppAPI.http",
+              "RelativeToolTip": "TodoAppAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-11-15T05:06:36.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAFUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T04:49:19.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddInboxCardController.cs",
+              "DocumentMoniker": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Controllers\\AddInboxCardController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AddInboxCardController.cs",
+              "ToolTip": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Controllers\\AddInboxCardController.cs",
+              "RelativeToolTip": "Controllers\\AddInboxCardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T04:53:30.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserBoardRecentService.cs",
+              "DocumentMoniker": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Service\\UserBoardRecentService.cs",
+              "RelativeDocumentMoniker": "Service\\UserBoardRecentService.cs",
+              "ToolTip": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Service\\UserBoardRecentService.cs",
+              "RelativeToolTip": "Service\\UserBoardRecentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T07:02:07.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Service\\UserService.cs",
+              "RelativeDocumentMoniker": "Service\\UserService.cs",
+              "ToolTip": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Service\\UserService.cs",
+              "RelativeToolTip": "Service\\UserService.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T07:02:10.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthResponse.cs",
+              "DocumentMoniker": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\DTOs\\AuthResponse.cs",
+              "RelativeDocumentMoniker": "DTOs\\AuthResponse.cs",
+              "ToolTip": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\DTOs\\AuthResponse.cs",
+              "RelativeToolTip": "DTOs\\AuthResponse.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T07:12:36.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAACgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T04:53:30.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "VerifyTwoFactorResponse.cs",
+              "DocumentMoniker": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\DTOs\\VerifyTwoFactorResponse.cs",
+              "RelativeDocumentMoniker": "DTOs\\VerifyTwoFactorResponse.cs",
+              "ToolTip": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\DTOs\\VerifyTwoFactorResponse.cs",
+              "RelativeToolTip": "DTOs\\VerifyTwoFactorResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T05:39:54.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20251115050206_InitDB.cs",
+              "DocumentMoniker": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Migrations\\20251115050206_InitDB.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251115050206_InitDB.cs",
+              "ToolTip": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Migrations\\20251115050206_InitDB.cs",
+              "RelativeToolTip": "Migrations\\20251115050206_InitDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T05:02:06.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BoardConfiguration.cs",
+              "DocumentMoniker": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Configurations\\BoardConfiguration.cs",
+              "RelativeDocumentMoniker": "Configurations\\BoardConfiguration.cs",
+              "ToolTip": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Configurations\\BoardConfiguration.cs",
+              "RelativeToolTip": "Configurations\\BoardConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T04:53:28.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "VerifyOtpRequest.cs",
+              "DocumentMoniker": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\DTOs\\VerifyOtpRequest.cs",
+              "RelativeDocumentMoniker": "DTOs\\VerifyOtpRequest.cs",
+              "ToolTip": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\DTOs\\VerifyOtpRequest.cs",
+              "RelativeToolTip": "DTOs\\VerifyOtpRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T04:51:39.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ActivityConfiguration.cs",
+              "DocumentMoniker": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Configurations\\ActivityConfiguration.cs",
+              "RelativeDocumentMoniker": "Configurations\\ActivityConfiguration.cs",
+              "ToolTip": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Configurations\\ActivityConfiguration.cs",
+              "RelativeToolTip": "Configurations\\ActivityConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T04:53:28.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-15T04:33:37.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Dockerfile",
+              "RelativeDocumentMoniker": "Dockerfile",
+              "ToolTip": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Dockerfile",
+              "RelativeToolTip": "Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-15T04:35:17.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UserRecentCotroller.cs",
+              "DocumentMoniker": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Controllers\\UserRecentCotroller.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserRecentCotroller.cs",
+              "ToolTip": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Controllers\\UserRecentCotroller.cs",
+              "RelativeToolTip": "Controllers\\UserRecentCotroller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T04:53:26.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "WorkspaceController.cs",
+              "DocumentMoniker": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Controllers\\WorkspaceController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WorkspaceController.cs",
+              "ToolTip": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Controllers\\WorkspaceController.cs",
+              "RelativeToolTip": "Controllers\\WorkspaceController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T04:53:25.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UpdateListRequest.cs",
+              "DocumentMoniker": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\DTOs\\UpdateListRequest.cs",
+              "RelativeDocumentMoniker": "DTOs\\UpdateListRequest.cs",
+              "ToolTip": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\DTOs\\UpdateListRequest.cs",
+              "RelativeToolTip": "DTOs\\UpdateListRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T04:53:25.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "WorkspaceDTO.cs",
+              "DocumentMoniker": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\DTOs\\WorkspaceDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\WorkspaceDTO.cs",
+              "ToolTip": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\DTOs\\WorkspaceDTO.cs",
+              "RelativeToolTip": "DTOs\\WorkspaceDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T04:53:22.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "WorkspaceMembersDto.cs",
+              "DocumentMoniker": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\DTOs\\WorkspaceMembersDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\WorkspaceMembersDto.cs",
+              "ToolTip": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\DTOs\\WorkspaceMembersDto.cs",
+              "RelativeToolTip": "DTOs\\WorkspaceMembersDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T04:53:21.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ActivityController.cs",
+              "DocumentMoniker": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Controllers\\ActivityController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ActivityController.cs",
+              "ToolTip": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Controllers\\ActivityController.cs",
+              "RelativeToolTip": "Controllers\\ActivityController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T04:51:27.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "WorkspaceService.cs",
+              "DocumentMoniker": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Service\\WorkspaceService.cs",
+              "RelativeDocumentMoniker": "Service\\WorkspaceService.cs",
+              "ToolTip": "D:\\Git\\Web\\TrelloClone_v2\\Backend\\TodoAppAPI\\Service\\WorkspaceService.cs",
+              "RelativeToolTip": "Service\\WorkspaceService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T04:33:47.221Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 955,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
